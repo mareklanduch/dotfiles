@@ -1,0 +1,10 @@
+# sekrety i rzeczy lokalne - nigdy nie commitować
+*.key
+*.pem
+*_token
+*.secret
+.env
+.env.*
+
+# nvim - stan/lockfile maszynowy (zostaw lazy-lock.json jeśli chcesz pinować wersje)
+nvim/.config/nvim/.luarc.json
